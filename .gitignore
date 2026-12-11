@@ -1,0 +1,11 @@
+# competition data is not redistributed
+data/
+*.csv
+!sample_submission_format.csv
+outputs/
+*.pkl
+*.so
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+_work/
